@@ -13,10 +13,11 @@ from portfolio_fetcher import fetch_portfolio
 # ═══════════════════════════════════════════
 # НАСТРОЙКИ — заполни свои ключи
 # ═══════════════════════════════════════════
-TELEGRAM_TOKEN    = "ВАШ_TELEGRAM_BOT_TOKEN"
-TELEGRAM_CHAT_ID  = "ВАШ_CHAT_ID"
-ANTHROPIC_API_KEY = "ВАШ_ANTHROPIC_KEY"
-WALLET_ADDRESS    = "ВАШ_POLYMARKET_WALLET_0x..."
+import os
+TELEGRAM_TOKEN    = os.environ.get("TELEGRAM_TOKEN", "")
+TELEGRAM_CHAT_ID  = os.environ.get("TELEGRAM_CHAT_ID", "")
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+WALLET_ADDRESS    = os.environ.get("WALLET_ADDRESS", "")
 
 INTERVAL_MINUTES = 30
 MIN_LIQUIDITY    = 5000
